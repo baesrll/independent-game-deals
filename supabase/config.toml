@@ -1,7 +1,0 @@
-project_id = "independent-game-deals"
-
-[functions.sync-steam]
-verify_jwt = false
-
-[functions.sync-xbox]
-verify_jwt = false
